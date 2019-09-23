@@ -6,7 +6,7 @@ Welcome to the mern_stack_highpaw wiki!
 
 * [Project Proposal](../wiki/Project-Proposal)
 * [MVP List]()
-* [Schema]()
+* [Schema](https://github.com/tiffythinhdang/mern_stack_highpaw/wiki/Schema)
 * [Sample State]()
 * [Frontend routes and components]()
 * [Backend routes]()
