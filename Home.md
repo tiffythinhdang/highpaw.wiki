@@ -4,7 +4,7 @@ Welcome to the mern_stack_highpaw wiki!
 
 [Highpaw Live](https://uwuelp.herokuapp.com "Highpaw Homepage")
 
-* [Project Proposal](../wiki/Project_Proposal)
+* [Project Proposal](../wiki/Project-Proposal)
 * [MVP List]()
 * [Schema]()
 * [Sample State]()
