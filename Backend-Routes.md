@@ -11,6 +11,7 @@
 * `POST /api/dogs/` - adds a dog
 * `GET /api/dogs/:id` - shows a specific dog
 * `GET /api/dogs/walk/:walkId` - shows all dogs in one walk
+* `GET /api/dogs//user/:user_id` - shows all dogs that belongs to a user
 * `DELETE /api/dogs/:id` - deletes a dog
 
 ### `requests`
